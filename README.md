@@ -12,5 +12,6 @@ Currently building:
 
 - Tessera, a demo initially mini cms, with a purpose of a strapi like (includes: Next.js, graphql, apollo, ci/cd, ...).
 - PulseFeed, a demo real-time market data visualization platform (includes: Next.js, WebSockets, D3.js, storybook, ...)
+- Revenue leakage recovery tool.
 
 Reach me at ah.9alah at gmail dot com
