@@ -16,6 +16,10 @@ Currently building:
 
 Reach me at ah.9alah at gmail dot com
 
+---
+<a href="https://git.io/streak-stats"><img src="./profile/streak.svg" alt="GitHub Streak" width="auto" /></a>
+
+---
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
