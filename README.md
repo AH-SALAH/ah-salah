@@ -19,14 +19,14 @@ Reach me at ah.9alah at gmail dot com
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/AH-SALAH/ah-salah/tree/output/github-contribution-grid-snake-dark.svg"
+    srcset="https://raw.githubusercontent.com/AH-SALAH/ah-salah/output/github-contribution-grid-snake-dark.svg"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/AH-SALAH/ah-salah/tree/output/github-contribution-grid-snake.svg"
+    srcset="https://raw.githubusercontent.com/AH-SALAH/ah-salah/output/github-contribution-grid-snake.svg"
   />
-  <!-- <img
+  <img
     alt="github contribution grid snake animation"
-    src="https://raw.githubusercontent.com/AH-SALAH/ah-salah/tree/main/github-contribution-grid-snake.svg"
-  /> -->
+    src="https://raw.githubusercontent.com/AH-SALAH/ah-salah/output/github-contribution-grid-snake.svg"
+  />
 </picture>
