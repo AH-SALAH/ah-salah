@@ -2,8 +2,26 @@
 
 # アハマド　サラーハ
 
-Senior Frontend Developer, specializing in real-time data visualization and high-performance interfaces, ai-integration, (React, Next.js, TypeScript, GraphQL, etc..).
+Senior Frontend Developer, specializing in real-time data visualization and high-performance interfaces, ai-integration.
 
+---
+[![My Skills](https://skillicons.dev/icons?i=html,css,sass,bootstrap,tailwind,js,ts,react,redux,nextjs,vue,nodejs,express,graphql,webpack,vite,py,django,fastapi,redis,sqlite,postgresql,docker,githubactions,electron,cloudflare,vercel,netlify,wordpress,vscode)](https://skillicons.dev) 
+<br>
+<img src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cursor/cursor-original.svg' width="50" height="50" />
+<img src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claudecode/claudecode-original.svg' width="50" height="50" />
+<img src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/codex/codex-original.svg' width="50" height="50" />
+<img src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg' width="50" height="50" />
+<img src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/materialui/materialui-original.svg' width="50" height="50" />
+<img src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/antdesign/antdesign-original.svg' width="50" height="50" />
+<img src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/zustand/zustand-original.svg' width="50" height="50" />
+<img src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/d3js/d3js-original.svg' width="50" height="50" />
+<img src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastify/fastify-original.svg' width="50" height="50" />
+<img src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg' width="50" height="50" />
+<img src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bruno/bruno-original.svg' width="50" height="50" />
+...
+---
+
+          
 Most of my professional work over the past years was built for employers and government or enterprise clients under private repositories through this account (https://github.com/ahmed-sala7), so it is not reflected in the projects here.
 
 The repositories in this account are personal projects I am building to go deeper on tech generally or specific areas.
