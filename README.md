@@ -24,7 +24,7 @@ Senior Frontend Developer, specializing in real-time data visualization and high
 ---
 
           
-Most of my professional work over the past years was built for employers and government or enterprise clients under private repositories through this account (https://github.com/ahmed-sala7), so it is not reflected in the projects here.
+Most of the professional work over the past years was built for employers and enterprise clients under private repositories through this account (https://github.com/ahmed-sala7), so it is not reflected in the projects here.
 
 The repositories in this account are personal projects I am building to go deeper on tech generally or specific areas.
 
