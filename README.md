@@ -4,6 +4,7 @@
 
 Senior Frontend Developer, specializing in real-time data visualization and high-performance interfaces, ai-integration.
 
+<!--
 ---
 ![My Skills](https://skillicons.dev/icons?i=html,css,sass,bootstrap,tailwind,js,ts,react,redux,nextjs,vue,nodejs,express,graphql,webpack,vite,py,django,fastapi,redis,sqlite,postgresql,docker,githubactions,electron,cloudflare,vercel,netlify,wordpress,vscode)
 <br>
@@ -21,7 +22,7 @@ Senior Frontend Developer, specializing in real-time data visualization and high
 <img src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/socketio/socketio-original.svg' width="50" height="50" />
 <img src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg' width="50" height="50" />
 <img src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bruno/bruno-original.svg' width="50" height="50" />
-...
+... -->
 ---
 
           
@@ -31,8 +32,8 @@ The repositories in this account are personal projects I am building to go deepe
 
 Currently building:
 
-- Tessera, a demo initially mini cms, with a purpose of a strapi like (includes: Next.js, graphql, apollo, ci/cd, ...).
-- PulseFeed, a demo real-time market data visualization platform (includes: Next.js, WebSockets, D3.js, storybook, ...).
+- Tessera, a demo initially mini cms, with a purpose of a strapi like.
+- PulseFeed, a demo real-time market data visualization platform.
 - Revenue leakage recovery tool.
 - Med-PF
 
