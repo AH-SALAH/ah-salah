@@ -31,7 +31,7 @@ The repositories in this account are personal projects I am building to go deepe
 Currently building:
 
 - Tessera, a demo initially mini cms, with a purpose of a strapi like (includes: Next.js, graphql, apollo, ci/cd, ...).
-- PulseFeed, a demo real-time market data visualization platform (includes: Next.js, WebSockets, D3.js, storybook, ...)
+- PulseFeed, a demo real-time market data visualization platform (includes: Next.js, WebSockets, D3.js, storybook, ...).
 - Revenue leakage recovery tool.
 - Med-PF
 
