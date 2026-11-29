@@ -14,8 +14,10 @@ Senior Frontend Developer, specializing in real-time data visualization and high
 <img src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/materialui/materialui-original.svg' width="50" height="50" />
 <img src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/antdesign/antdesign-original.svg' width="50" height="50" />
 <img src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/zustand/zustand-original.svg' width="50" height="50" />
+<img src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/storybook/storybook-original.svg' width="50" height="50" />
 <img src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/d3js/d3js-original.svg' width="50" height="50" />
 <img src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastify/fastify-original.svg' width="50" height="50" />
+<img src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/socketio/socketio-original.svg' width="50" height="50" />
 <img src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg' width="50" height="50" />
 <img src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bruno/bruno-original.svg' width="50" height="50" />
 ...
