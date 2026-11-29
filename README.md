@@ -5,7 +5,7 @@
 Senior Frontend Developer, specializing in real-time data visualization and high-performance interfaces, ai-integration.
 
 ---
-[![My Skills](https://skillicons.dev/icons?i=html,css,sass,bootstrap,tailwind,js,ts,react,redux,nextjs,vue,nodejs,express,graphql,webpack,vite,py,django,fastapi,redis,sqlite,postgresql,docker,githubactions,electron,cloudflare,vercel,netlify,wordpress,vscode)](https://skillicons.dev) 
+![My Skills](https://skillicons.dev/icons?i=html,css,sass,bootstrap,tailwind,js,ts,react,redux,nextjs,vue,nodejs,express,graphql,webpack,vite,py,django,fastapi,redis,sqlite,postgresql,docker,githubactions,electron,cloudflare,vercel,netlify,wordpress,vscode)
 <br>
 <img src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cursor/cursor-original.svg' width="50" height="50" />
 <img src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claudecode/claudecode-original.svg' width="50" height="50" />
